@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHRINI Organic Moringa Powder | शुद्ध मोरिंगा पावडर</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green-deep:#2E7D32;
+  --green-soft:#66BB6A;
+  --white:#FFFFFF;
+  --beige:#F8F5EE;
+  --ink:#1B2B1E;
+  --gold:#C9A227;
+  --line: rgba(27,43,30,0.12);
+  --font-mr: 'Noto Sans Devanagari', sans-serif;
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:linear-gradient(180deg, #F8F5EE 0%, #F2EEE6 100%);
+  color:var(--ink);
+  font-family:var(--font-mr);
+  line-height:1.7;
+  overflow-x:hidden;
+  min-height:100%;
+}
+body.lang-en{font-family:var(--font-body);}
+[data-mr]{display:inline;}
+[data-en]{display:none;}
+body.lang-en [data-mr]{display:none;}
+body.lang-en [data-en]{display:inline;}
+[data-mr-block]{display:block;}
+[data-en-block]{display:none;}
+body.lang-en [data-mr-block]{display:none;}
+body.lang-en [data-en-block]{display:block;}
+
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;border:none;}
+section{position:relative;}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px;}
+
+/* leaf vein divider — signature motif */
+.vein-divider{width:100%;height:34px;overflow:hidden;line-height:0;}
+.vein-divider svg{width:100%;height:34px;display:block;}
+
+/* HEADER */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(248,245,238,0.96);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(27,43,30,0.08);
+  box-shadow:0 12px 35px rgba(27,43,30,0.08);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px 24px;max-width:1140px;margin:0 auto;
+  gap:14px;
+}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:var(--green-deep);}
+.logo .leaf{width:26px;height:26px;flex-shrink:0;}
+.lang-switch{
+  display:flex;border:1.5px solid var(--green-deep);border-radius:999px;overflow:hidden;font-size:0.82rem;font-weight:600;
+}
+.lang-switch button{
+  padding:7px 14px;background:transparent;color:var(--green-deep);transition:.2s;
+}
+.lang-switch button.active{background:var(--green-deep);color:#fff;}
+.header-cta{display:none;}
+@media(min-width:760px){
+  .header-cta{display:flex;gap:10px;align-items:center;}
+}
+
+/* HERO */
+.hero{
+  background:linear-gradient(180deg, #F9F6EE 0%, #EFE9D9 100%);
+  padding:48px 0 16px;
+  overflow:hidden;
+}
+.hero-grid{display:grid;gap:32px;align-items:center;}
+@media(min-width:880px){
+  .hero-grid{grid-template-columns:1.05fr 0.95fr;}
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--green-deep);color:#fff;font-size:0.72rem;font-weight:700;
+  letter-spacing:.04em;padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+body.lang-en .eyebrow{font-family:var(--font-body);text-transform:uppercase;}
+.hero h1{
+  font-family:var(--font-mr);font-weight:800;font-size:2.1rem;line-height:1.25;color:var(--ink);margin-bottom:16px;
+}
+body.lang-en .hero h1{font-family:var(--font-display);font-style:italic;font-weight:600;font-size:2.6rem;}
+.hero p.sub{font-size:1.02rem;color:#3c4a3d;margin-bottom:26px;max-width:480px;}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:13px;font-weight:700;font-size:0.95rem;
+  transition:transform .18s, box-shadow .18s, background .18s;
+  border:1.5px solid transparent;
+  box-shadow:0 12px 28px -14px rgba(27,43,30,0.14);
+}
+.btn:hover{transform:translateY(-1px);}
+.btn:active{transform:translateY(0);}
+.btn-primary{background:var(--green-deep);color:#fff;box-shadow:0 14px 30px -18px rgba(46,125,50,0.38);}
+.btn-primary:hover{background:#266a32;}
+.btn-outline{background:#fff;color:var(--green-deep);border:1.5px solid var(--green-deep);}
+.btn-outline:hover{background:rgba(102,187,106,0.12);}
+
+.hero-image{position:relative;}
+.hero-image .frame{
+  background:#fff;border-radius:28px;padding:24px;box-shadow:0 40px 90px -45px rgba(27,43,30,0.28);
+  position:relative;
+}
+.hero-image .frame img{border-radius:18px;width:100%;aspect-ratio:4/5;object-fit:cover;background:linear-gradient(140deg,#cfe8d1,#9fcaa3);}
+.badge-float{
+  position:absolute;bottom:-18px;left:18px;background:#fff;border-radius:16px;padding:14px 18px;
+  box-shadow:0 18px 40px -20px rgba(0,0,0,0.18);display:flex;align-items:center;gap:10px;font-weight:700;font-size:0.88rem;
+}
+.badge-float .dot{width:10px;height:10px;border-radius:50%;background:var(--gold);}
+
+.trust-strip{
+  display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;padding:18px 0;border-top:1px solid var(--line);
+  font-size:0.82rem;font-weight:600;color:#3c4a3d;
+}
+.trust-strip span{display:flex;align-items:center;gap:6px;}
+
+/* SECTION HEADERS */
+.section-pad{padding:64px 0;}
+.section-head{text-align:center;max-width:640px;margin:0 auto 40px;}
+.section-head .tag{color:var(--green-deep);font-weight:700;font-size:0.78rem;letter-spacing:.05em;margin-bottom:8px;display:block;}
+body.lang-en .section-head .tag{text-transform:uppercase;font-family:var(--font-body);}
+.section-head h2{font-family:var(--font-mr);font-size:1.7rem;font-weight:800;}
+body.lang-en .section-head h2{font-family:var(--font-display);font-style:italic;font-weight:600;font-size:2.1rem;}
+.section-head p{margin-top:10px;color:#4a5a4b;}
+
+/* BENEFITS */
+.benefit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+@media(min-width:760px){.benefit-grid{grid-template-columns:repeat(5,1fr);}}
+.benefit-card{
+  background:#fff;border-radius:18px;padding:24px 18px;text-align:center;border:1px solid rgba(27,43,30,0.08);
+  transition:transform .2s, box-shadow .2s;
+  min-height:150px;display:flex;flex-direction:column;justify-content:center;
+}
+.benefit-card:hover{transform:translateY(-6px);box-shadow:0 20px 36px -24px rgba(46,125,50,0.24);}
+.benefit-card .icon{font-size:2rem;margin-bottom:14px;}
+.benefit-card h3{font-size:0.95rem;font-weight:700;line-height:1.4;}
+
+/* WHY CHOOSE - comparison */
+.compare-table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px -20px rgba(0,0,0,0.2);}
+.compare-table th, .compare-table td{padding:14px 16px;text-align:center;border-bottom:1px solid var(--line);font-size:0.88rem;}
+.compare-table th{background:var(--green-deep);color:#fff;font-weight:700;}
+.compare-table td:first-child, .compare-table th:first-child{text-align:left;font-weight:600;}
+.compare-table tr:last-child td{border-bottom:none;}
+.check{color:var(--green-deep);font-weight:800;}
+.cross{color:#b94a3c;font-weight:800;}
+
+/* PRODUCT INFO TABS */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;justify-content:center;}
+.tab-btn{padding:9px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:0.85rem;font-weight:600;color:#3c4a3d;}
+.tab-btn.active{background:var(--green-deep);color:#fff;border-color:var(--green-deep);}
+.tab-panel{display:none;background:#fff;border-radius:14px;padding:24px;border:1px solid var(--line);}
+.tab-panel.active{display:block;}
+.tab-panel ul{padding-left:20px;}
+.tab-panel li{margin-bottom:6px;}
+
+/* LAB REPORT */
+.lab-section{background:var(--ink);color:#fff;}
+.lab-section .section-head h2, .lab-section .section-head .tag{color:#fff;}
+.lab-grid{display:grid;gap:22px;}
+@media(min-width:880px){.lab-grid{grid-template-columns:1fr 1fr;}}
+.lab-card{
+  background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-radius:16px;padding:24px;
+}
+.lab-card h3{font-size:1.05rem;font-weight:700;margin-bottom:14px;color:var(--green-soft);}
+.lab-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,0.1);font-size:0.88rem;}
+.lab-row:last-child{border-bottom:none;}
+.lab-row .res{font-weight:700;color:#fff;}
+.lab-meta{font-size:0.78rem;color:rgba(255,255,255,0.6);margin-top:14px;}
+.cert-gallery{display:flex;gap:14px;margin-top:24px;flex-wrap:wrap;}
+.cert-chip{
+  background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);border-radius:10px;padding:14px 18px;
+  display:flex;align-items:center;gap:10px;font-size:0.82rem;font-weight:600;
+}
+.lab-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap;}
+
+/* HOW TO USE */
+.use-grid{display:grid;grid-template-columns:1fr;gap:16px;}
+@media(min-width:760px){.use-grid{grid-template-columns:repeat(5,1fr);}}
+.use-card{background:#fff;border-radius:14px;padding:20px;text-align:center;border:1px solid var(--line);}
+.use-card .icon{font-size:1.9rem;margin-bottom:10px;}
+.use-card h4{font-size:0.88rem;font-weight:700;margin-bottom:4px;}
+.use-card p{font-size:0.78rem;color:#5a6a5b;}
+
+/* TESTIMONIALS */
+.testi-track{display:flex;gap:18px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory;}
+.testi-track::-webkit-scrollbar{height:6px;}
+.testi-track::-webkit-scrollbar-thumb{background:var(--green-soft);border-radius:10px;}
+.testi-card{
+  scroll-snap-align:start;flex:0 0 86%;background:#fff;border-radius:16px;padding:24px;border:1px solid var(--line);
+}
+@media(min-width:760px){.testi-card{flex:0 0 32%;}}
+.testi-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(140deg,#a8d6ab,#2E7D32);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;}
+.stars{color:var(--gold);font-size:0.85rem;letter-spacing:1px;}
+.testi-card p.quote{font-size:0.9rem;color:#3c4a3d;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden;}
+.faq-q{padding:16px 18px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:0.92rem;}
+.faq-q .plus{transition:transform .2s;color:var(--green-deep);font-size:1.2rem;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease;padding:0 18px;font-size:0.88rem;color:#4a5a4b;}
+.faq-item.open .faq-a{padding-bottom:16px;}
+
+/* PRICING */
+.price-grid{display:grid;gap:18px;}
+@media(min-width:760px){.price-grid{grid-template-columns:repeat(3,1fr);}}
+.price-card{background:#fff;border-radius:20px;padding:30px 26px;border:1px solid rgba(27,43,30,0.08);text-align:center;position:relative;}
+.price-card.featured{border:2px solid var(--green-deep);box-shadow:0 22px 55px -30px rgba(46,125,50,0.25);}
+.price-card .ribbon{
+  position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--gold);color:#fff;font-size:0.75rem;
+  font-weight:700;padding:6px 16px;border-radius:999px;
+}
+.price-card h3{font-size:1.05rem;font-weight:700;margin-bottom:6px;}
+.price-card .amt{font-family:var(--font-display);font-size:1.9rem;font-weight:600;color:var(--green-deep);margin:10px 0;}
+.price-card ul{list-style:none;font-size:0.85rem;color:#4a5a4b;margin:14px 0 20px;text-align:left;display:inline-block;}
+.price-card ul li{padding:5px 0;}
+.price-card ul li::before{content:"✓ ";color:var(--green-deep);font-weight:800;}
+.wholesale-note{text-align:center;margin-top:24px;font-size:0.9rem;color:#3c4a3d;font-weight:600;}
+
+/* ORDER FORM */
+.order-section{background:linear-gradient(180deg,#EFEAD9,var(--beige));}
+.order-card{background:#fff;border-radius:24px;padding:34px;box-shadow:0 32px 80px -35px rgba(27,43,30,0.18);max-width:700px;margin:0 auto;border:1px solid rgba(46,125,50,0.1);}
+.form-grid{display:grid;gap:14px;}
+@media(min-width:600px){.form-grid{grid-template-columns:1fr 1fr;}}
+.form-grid .full{grid-column:1/-1;}
+label{font-size:0.8rem;font-weight:700;display:block;margin-bottom:6px;color:#2e3b2f;}
+input, select, textarea{
+  width:100%;padding:12px 14px;border-radius:9px;border:1.5px solid var(--line);font-family:inherit;font-size:0.92rem;background:#FBFAF6;
+}
+input:focus, select:focus, textarea:focus{outline:none;border-color:var(--green-deep);}
+.submit-btn{width:100%;margin-top:18px;justify-content:center;padding:15px;font-size:1rem;}
+
+/* FLOATING WHATSAPP */
+.float-wa{
+  position:fixed;bottom:22px;right:18px;z-index:60;background:#25D366;width:58px;height:58px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -8px rgba(0,0,0,0.4);
+}
+.float-wa svg{width:30px;height:30px;fill:#fff;}
+.sticky-mobile-cta{
+  position:fixed;bottom:0;left:0;right:0;z-index:55;background:#fff;border-top:1px solid var(--line);
+  display:flex;gap:10px;padding:10px 16px;box-shadow:0 -10px 20px -16px rgba(0,0,0,0.2);
+}
+@media(min-width:760px){.sticky-mobile-cta{display:none;}}
+.sticky-mobile-cta .btn{flex:1;justify-content:center;padding:13px;font-size:0.88rem;}
+body{padding-bottom:74px;}
+@media(min-width:760px){body{padding-bottom:0;}}
+
+/* CONTACT + FOOTER */
+.contact-grid{display:grid;gap:24px;}
+@media(min-width:760px){.contact-grid{grid-template-columns:1fr 1fr;}}
+.contact-card{background:#fff;border-radius:14px;padding:24px;border:1px solid var(--line);}
+.contact-row{display:flex;align-items:flex-start;gap:12px;margin-bottom:16px;font-size:0.92rem;}
+.contact-row .icon{font-size:1.2rem;}
+.map-box{background:#dfe6df;border-radius:14px;height:240px;display:flex;align-items:center;justify-content:center;color:#5a6a5b;font-size:0.85rem;border:1px solid var(--line);}
+
+footer{background:var(--ink);color:rgba(255,255,255,0.75);padding:50px 0 24px;font-size:0.88rem;}
+.footer-grid{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;margin-bottom:28px;}
+.footer-grid h4{color:#fff;margin-bottom:10px;font-weight:700;}
+.footer-grid a{display:block;margin-bottom:6px;color:rgba(255,255,255,0.7);}
+.social-row{display:flex;gap:12px;margin-top:10px;}
+.social-row a{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;}
+.copyright{text-align:center;padding-top:18px;border-top:1px solid rgba(255,255,255,0.12);font-size:0.78rem;color:rgba(255,255,255,0.5);}
+
+.toast{
+  position:fixed;top:80px;left:50%;transform:translateX(-50%) translateY(-20px);background:var(--ink);color:#fff;
+  padding:12px 22px;border-radius:10px;font-size:0.88rem;font-weight:600;opacity:0;transition:.3s;z-index:200;pointer-events:none;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="logo">
+      <svg class="leaf" viewBox="0 0 24 24" fill="none"><path d="M3 21C3 21 4 9 12 5C20 9 21 21 21 21" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/><path d="M12 5V21" stroke="#66BB6A" stroke-width="2" stroke-linecap="round"/></svg>
+      SHRINI
+    </div>
+    <div class="lang-switch">
+      <button id="btn-mr" class="active" onclick="setLang('mr')">मराठी</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+    <div class="header-cta">
+      <a href="#order" class="btn btn-primary" style="padding:10px 18px;font-size:0.85rem;">
+        <span data-mr>ऑर्डर करा</span><span data-en>Order Now</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">🌿 <span data-mr>१००% ऑर्गेनिक | लॅब टेस्टेड</span><span data-en>100% Organic | Lab Tested</span></span>
+      <h1>
+        <span data-mr-block>शुद्ध, नैसर्गिक आणि शक्तिशाली<br>मोरिंगा पावडर</span>
+        <span data-en-block>Pure, Natural & Powerful<br>Moringa Powder</span>
+      </h1>
+      <p class="sub">
+        <span data-mr-block>SHRINI मोरिंगा पावडर — रोगप्रतिकारशक्ती, ऊर्जा आणि संपूर्ण आरोग्यासाठी निसर्गाची देणगी. प्रयोगशाळेत तपासलेले, १००% सेंद्रिय.</span>
+        <span data-en-block>SHRINI Moringa Powder — nature's gift for immunity, energy and complete wellness. Lab-tested, 100% organic, hygienically processed.</span>
+      </p>
+      <div class="btn-row">
+        <a href="#order" class="btn btn-primary">
+          🛒 <span data-mr>ऑर्डर करा</span><span data-en>Order Now</span>
+        </a>
+        <a href="#lab-report" class="btn btn-outline">
+          📄 <span data-mr>लॅब रिपोर्ट पहा</span><span data-en>View Lab Report</span>
+        </a>
+      </div>
+      <div class="trust-strip">
+        <span>🔬 <span data-mr>Jeevanrekha लॅब टेस्टेड</span><span data-en>Jeevanrekha Lab Tested</span></span>
+        <span>🌱 <span data-mr>१००% नैसर्गिक</span><span data-en>100% Natural</span></span>
+        <span>🚫 <span data-mr>कोणतेही रासायनिक मिश्रण नाही</span><span data-en>No Additives</span></span>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="frame">
+        <img src="moringa.jpg" alt="Moringa Powder">
+        <div class="badge-float"><span class="dot"></span> <span data-mr>लॅब प्रमाणित</span><span data-en>Lab Certified</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="vein-divider"><svg viewBox="0 0 1140 34" preserveAspectRatio="none"><path d="M0 17 Q 285 0 570 17 T 1140 17" stroke="#66BB6A" stroke-width="2" fill="none" opacity="0.5"/></svg></div>
+
+<!-- BENEFITS -->
+<section class="section-pad" id="benefits">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag" data-mr>फायदे</span><span class="tag" data-en>Benefits</span>
+      <h2><span data-mr>मोरिंगा पावडरचे मुख्य फायदे</span><span data-en>Key Benefits of Moringa Powder</span></h2>
+      <p data-mr>निसर्गाचे संपूर्ण पोषण, एका चमचाभर पावडरमध्ये.</p>
+      <p data-en>Nature's complete nutrition, in one spoon of powder.</p>
+    </div>
+    <div class="benefit-grid">
+      <div class="benefit-card"><div class="icon">🛡️</div><h3><span data-mr>रोगप्रतिकारशक्ती वाढवते</span><span data-en>Boosts Immunity</span></h3></div>
+      <div class="benefit-card"><div class="icon">🩸</div><h3><span data-mr>आयर्न व कॅल्शियमयुक्त</span><span data-en>Rich in Iron & Calcium</span></h3></div>
+      <div class="benefit-card"><div class="icon">⚡</div><h3><span data-mr>नैसर्गिक ऊर्जा वाढवते</span><span data-en>Natural Energy Booster</span></h3></div>
+      <div class="benefit-card"><div class="icon">✨</div><h3><span data-mr>अँटीऑक्सिडंट्सने समृद्ध</span><span data-en>Rich in Antioxidants</span></h3></div>
+      <div class="benefit-card"><div class="icon">🌿</div><h3><span data-mr>संपूर्ण आरोग्यासाठी उपयुक्त</span><span data-en>Supports Overall Wellness</span></h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section class="section-pad" style="background:#fff;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag" data-mr>आमची निवड का?</span><span class="tag" data-en>Why Choose Us</span>
+      <h2><span data-mr>SHRINI मोरिंगा का निवडावी?</span><span data-en>Why Choose Our Moringa Powder?</span></h2>
+    </div>
+    <div style="overflow-x:auto;">
+    <table class="compare-table">
+      <tr><th><span data-mr>वैशिष्ट्य</span><span data-en>Feature</span></th><th>SHRINI</th><th><span data-mr>इतर ब्रँड</span><span data-en>Other Brands</span></th></tr>
+      <tr><td><span data-mr>लॅब टेस्टेड</span><span data-en>Lab Tested</span></td><td class="check">✓</td><td class="cross">✕</td></tr>
+      <tr><td><span data-mr>१००% नैसर्गिक</span><span data-en>100% Natural</span></td><td class="check">✓</td><td class="cross">✕</td></tr>
+      <tr><td><span data-mr>कोणतेही रासायनिक मिश्रण नाही</span><span data-en>No Artificial Additives</span></td><td class="check">✓</td><td class="cross">✕</td></tr>
+      <tr><td><span data-mr>स्वच्छतेने प्रक्रिया केलेली</span><span data-en>Hygienically Processed</span></td><td class="check">✓</td><td class="cross">✕</td></tr>
+      <tr><td><span data-mr>पोषणतत्वांनी समृद्ध</span><span data-en>Nutrient Rich</span></td><td class="check">✓</td><td class="cross">✕</td></tr>
+    </table>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT INFO -->
+<section class="section-pad" id="product-info">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag" data-mr>उत्पादन माहिती</span><span class="tag" data-en>Product Information</span>
+      <h2><span data-mr>SHRINI मोरिंगा पावडर — संपूर्ण माहिती</span><span data-en>Complete Product Details</span></h2>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="desc"><span data-mr>वर्णन</span><span data-en>Description</span></button>
+      <button class="tab-btn" data-tab="ingr"><span data-mr>घटक</span><span data-en>Ingredients</span></button>
+      <button class="tab-btn" data-tab="nutr"><span data-mr>पोषण माहिती</span><span data-en>Nutrition</span></button>
+      <button class="tab-btn" data-tab="usage"><span data-mr>वापर सूचना</span><span data-en>Usage</span></button>
+      <button class="tab-btn" data-tab="store"><span data-mr>साठवण</span><span data-en>Storage</span></button>
+      <button class="tab-btn" data-tab="weight"><span data-mr>वजन व शेल्फ लाइफ</span><span data-en>Weight & Shelf Life</span></button>
+    </div>
+    <div class="tab-panel active" id="panel-desc">
+      <p data-mr>SHRINI मोरिंगा पावडर शेवग्याच्या (Moringa Oleifera) निवडक पानांपासून, सूर्यप्रकाशात नैसर्गिक पद्धतीने वाळवून तयार केली जाते. कोणतेही प्रिझर्वेटिव्ह किंवा रासायनिक घटक न वापरता, स्वच्छतेने प्रक्रिया करून ही पावडर तयार केली जाते — जेणेकरून तुम्हाला निसर्गाचे पूर्ण पोषण मिळेल.</p>
+      <p data-en>SHRINI Moringa Powder is made from carefully selected Moringa Oleifera leaves, naturally sun-dried and hygienically processed without any preservatives or chemical additives — delivering nature's complete nutrition in every spoon.</p>
+    </div>
+    <div class="tab-panel" id="panel-ingr">
+      <ul><li data-mr-block>१००% शुद्ध मोरिंगा (शेवगा) पानांची पावडर</li><li data-en-block>100% Pure Moringa (Drumstick) Leaf Powder</li>
+      <li data-mr-block>कोणतेही ॲडिटिव्ह किंवा फिलर नाही</li><li data-en-block>No additives or fillers</li></ul>
+    </div>
+    <div class="tab-panel" id="panel-nutr">
+      <ul>
+      <li data-mr-block>व्हिटॅमिन A, C, E व B-कॉम्प्लेक्स</li><li data-en-block>Vitamin A, C, E & B-Complex</li>
+      <li data-mr-block>कॅल्शियम, आयर्न, पोटॅशियम</li><li data-en-block>Calcium, Iron, Potassium</li>
+      <li data-mr-block>प्रथिने व अँटीऑक्सिडंट्स</li><li data-en-block>Protein & Antioxidants</li>
+      </ul>
+    </div>
+    <div class="tab-panel" id="panel-usage">
+      <p data-mr>दररोज सकाळी रिकाम्या पोटी किंवा रात्री झोपण्यापूर्वी ½ ते १ चमचा कोमट पाणी, दूध किंवा मधासोबत घ्या.</p>
+      <p data-en>Take ½ to 1 teaspoon daily, mixed with warm water, milk, or honey — preferably on an empty stomach in the morning or before bed.</p>
+    </div>
+    <div class="tab-panel" id="panel-store">
+      <p data-mr>थंड व कोरड्या जागी, हवाबंद डब्यात साठवा. सूर्यप्रकाशापासून दूर ठेवा.</p>
+      <p data-en>Store in a cool, dry place in an airtight container, away from direct sunlight.</p>
+    </div>
+    <div class="tab-panel" id="panel-weight">
+      <p data-mr><strong>वजन पर्याय:</strong> १०० ग्रॅम, २५० ग्रॅम, ५०० ग्रॅम<br><strong>शेल्फ लाइफ:</strong> उत्पादन तारखेपासून १२ महिने</p>
+      <p data-en><strong>Weight Options:</strong> 100g, 250g, 500g<br><strong>Shelf Life:</strong> 12 months from manufacturing date</p>
+    </div>
+  </div>
+</section>
+
+<!-- LAB REPORT -->
+<section class="section-pad lab-section" id="lab-report">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag" data-mr>गुणवत्ता हमी</span><span class="tag" data-en>Quality Assurance</span>
+      <h2><span data-mr>लॅब रिपोर्ट व प्रमाणपत्रे</span><span data-en>Lab Report & Certifications</span></h2>
+      <p style="color:rgba(255,255,255,0.7);" data-mr>Jeevanrekha Analytical Services (OPC) Pvt. Ltd. द्वारे तपासलेले</p>
+      <p style="color:rgba(255,255,255,0.7);" data-en>Tested by Jeevanrekha Analytical Services (OPC) Pvt. Ltd.</p>
+    </div>
+    <div class="lab-grid">
+      <div class="lab-card">
+        <h3 data-mr>फायटोकेमिकल चाचणी (Outward No. JAS/194/25)</h3>
+        <h3 data-en>Phytochemical Test (Outward No. JAS/194/25)</h3>
+        <div class="lab-row"><span>Alkaloids</span><span class="res" data-mr>आहे</span><span class="res" data-en>Present</span></div>
+        <div class="lab-row"><span>Flavonoids</span><span class="res" data-mr>आहे</span><span class="res" data-en>Present</span></div>
+        <div class="lab-row"><span>Phenolic Compound</span><span class="res" data-mr>आहे</span><span class="res" data-en>Present</span></div>
+        <div class="lab-row"><span>Tannins</span><span class="res" data-mr>आहे</span><span class="res" data-en>Present</span></div>
+        <div class="lab-row"><span>Saponin</span><span class="res" data-mr>नाही</span><span class="res" data-en>Absent</span></div>
+        <div class="lab-row"><span>Glycoside</span><span class="res" data-mr>नाही</span><span class="res" data-en>Absent</span></div>
+        <!-- <p class="lab-meta" data-mr>तारीख: ०४/१२/२०२५ | सहाय्यकर्ता: Dr. Shriram Savrikar</p>
+        <p class="lab-meta" data-en>Date: 04/12/2025 | Authorized by: Dr. Shriram Savrikar</p>
+     -->  </div>
+      <div class="lab-card">
+        <h3 data-mr>भौतिक-रासायनिक चाचणी (Outward No. JAS/193/25)</h3>
+        <h3 data-en>Physico-Chemical Test (Outward No. JAS/193/25)</h3>
+        <div class="lab-row"><span>LOD</span><span class="res">9.48 % w/w</span></div>
+        <div class="lab-row"><span data-mr>एकूण भस्म (Total Ash)</span><span data-en>Total Ash</span><span class="res">11.25 % w/w</span></div>
+        <div class="lab-row"><span data-mr>आम्ल अविलेय भस्म</span><span data-en>Acid Insoluble Ash</span><span class="res">1.23 % w/w</span></div>
+        <div class="lab-row"><span data-mr>जल विलेय अर्क</span><span data-en>Water Soluble Extractive</span><span class="res">29.95 % w/w</span></div>
+        <div class="lab-row"><span data-mr>अल्कोहोल विलेय अर्क</span><span data-en>Alcohol Soluble Extractive</span><span class="res">15.04 % w/w</span></div>
+        <div class="lab-row"><span>pH (10% aqueous)</span><span class="res">5.65</span></div>
+        <p class="lab-meta" data-mr>API (Part II, Volume IV) मानकांनुसार चाचणी</p>
+        <p class="lab-meta" data-en>Tested per API (Part II, Volume IV) standards</p>
+      </div>
+    </div>
+    <div class="cert-gallery">
+      <div class="cert-chip">📄 <span data-mr>टेस्ट रिपोर्ट १ (PDF)</span><span data-en>Test Report 1 (PDF)</span></div>
+      <div class="cert-chip">📄 <span data-mr>टेस्ट रिपोर्ट २ (PDF)</span><span data-en>Test Report 2 (PDF)</span></div>
+      <div class="cert-chip">📄 <a href="lab-report.pdf" download style="color:inherit; text-decoration:none;"><span data-mr>पूर्ण लॅब रिपोर्ट</span><span data-en>Full Lab Report</span></a></div>
+      <div class="cert-chip">🏷️ <span data-mr>ऑर्गेनिक प्रमाणपत्र</span><span data-en>Organic Certificate</span></div>
+    </div>
+    <div class="lab-actions">
+      <a href="lab-report.pdf" download class="btn btn-primary" onclick="showToast(currentLang==='mr'?'रिपोर्ट डाउनलोड सुरू...':'Downloading report...');">⬇️ <span data-mr>रिपोर्ट डाउनलोड करा</span><span data-en>Download Report</span></a>
+      <a href="#" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.5);" onclick="return false;">🖼️ <span data-mr>प्रमाणपत्र गॅलरी</span><span data-en>Certificate Gallery</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO USE -->
+<section class="section-pad" id="how-to-use">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag" data-mr>वापर पद्धत</span><span class="tag" data-en>How to Use</span>
+      <h2><span data-mr>मोरिंगा पावडर कशी वापरावी?</span><span data-en>How to Use Moringa Powder</span></h2>
+    </div>
+    <div class="use-grid">
+      <div class="use-card"><div class="icon">💧</div><h4 data-mr>पाण्यासोबत</h4><h4 data-en>With Water</h4><p data-mr>कोमट पाण्यात मिसळा</p><p data-en>Mix with warm water</p></div>
+      <div class="use-card"><div class="icon">🥛</div><h4 data-mr>दुधासोबत</h4><h4 data-en>With Milk</h4><p data-mr>रोज रात्री दुधात</p><p data-en>In milk before bed</p></div>
+      <div class="use-card"><div class="icon">🥤</div><h4 data-mr>स्मूदीमध्ये</h4><h4 data-en>In Smoothies</h4><p data-mr>फळांच्या स्मूदीत मिसळा</p><p data-en>Blend into smoothies</p></div>
+      <div class="use-card"><div class="icon">🍵</div><h4 data-mr>चहामध्ये</h4><h4 data-en>In Tea</h4><p data-mr>हर्बल चहात घाला</p><p data-en>Add to herbal tea</p></div>
+      <div class="use-card"><div class="icon">📅</div><h4 data-mr>रोजचा सप्लिमेंट</h4><h4 data-en>Daily Supplement</h4><p data-mr>नियमित आरोग्यासाठी</p><p data-en>For regular wellness</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section-pad" style="background:#fff;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag" data-mr>ग्राहकांचा अनुभव</span><span class="tag" data-en>Testimonials</span>
+      <h2><span data-mr>आमचे ग्राहक काय म्हणतात</span><span data-en>What Our Customers Say</span></h2>
+    </div>
+    <div class="testi-track">
+      <div class="testi-card">
+        <div class="testi-head"><div class="avatar">रा</div><div><strong data-mr-block>राणी रोकडे</strong><strong data-en-block>Rani Rokade</strong><div class="stars">★★★★★</div></div></div>
+        <p class="quote" data-mr>SHRINI मोरिंगा पावडर वापरून माझी ऊर्जा खूप वाढली. चव सुद्धा छान आहे आणि शुद्धता दिसून येते.</p>
+        <p class="quote" data-en>Using SHRINI Moringa Powder has really boosted my energy. The taste is great and the purity really shows.</p>
+      </div>
+      <div class="testi-card">
+        <div class="testi-head"><div class="avatar">सु</div><div><strong data-mr-block>सुनिता पाटील</strong><strong data-en-block>Sunita Patil</strong><div class="stars">★★★★★</div></div></div>
+        <p class="quote" data-mr>लॅब रिपोर्ट पाहून विश्वास वाटला. आता संपूर्ण कुटुंब नियमित वापरतो.</p>
+        <p class="quote" data-en>Seeing the lab report gave me real confidence. My whole family uses it regularly now.</p>
+      </div>
+      <div class="testi-card">
+        <div class="testi-head"><div class="avatar">अ</div><div><strong data-mr-block>अमोल देशमुख</strong><strong data-en-block>Amol Deshmukh</strong><div class="stars">★★★★☆</div></div></div>
+        <p class="quote" data-mr>WhatsApp वर ऑर्डर करणे खूप सोपे होते. वेळेवर डिलिव्हरी मिळाली.</p>
+        <p class="quote" data-en>Ordering via WhatsApp was super easy and delivery was right on time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-pad" id="faq">
+  <div class="wrap" style="max-width:760px;">
+    <div class="section-head">
+      <span class="tag" data-mr>प्रश्नोत्तरे</span><span class="tag" data-en>FAQ</span>
+      <h2><span data-mr>वारंवार विचारले जाणारे प्रश्न</span><span data-en>Frequently Asked Questions</span></h2>
+    </div>
+    <div id="faq-list"></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section-pad" style="background:#fff;" id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag" data-mr>किंमत</span><span class="tag" data-en>Pricing</span>
+      <h2><span data-mr>आपल्या गरजेनुसार पॅक निवडा</span><span data-en>Choose Your Pack</span></h2>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <h3 data-mr>सिंगल पॅक</h3><h3 data-en>Single Pack</h3>
+        <div class="amt">₹249</div>
+        <ul>
+          <li data-mr-block>१०० ग्रॅम पावडर</li><li data-en-block>100g Powder</li>
+          <li data-mr-block>नवीन ग्राहकांसाठी योग्य</li><li data-en-block>Great for first-time buyers</li>
+        </ul><br>
+        <a href="#order" class="btn btn-outline" style="width:100%;justify-content:center;"><span data-mr>ऑर्डर करा</span><span data-en>Order Now</span></a>
+      </div>
+      <div class="price-card featured">
+        <div class="ribbon" data-mr>सर्वाधिक लोकप्रिय</div><div class="ribbon" data-en>Most Popular</div>
+        <h3 data-mr>कॉम्बो पॅक</h3><h3 data-en>Combo Pack</h3>
+        <div class="amt">₹599</div>
+        <ul>
+          <li data-mr-block>३ x १०० ग्रॅम पावडर</li><li data-en-block>3 x 100g Powder</li>
+          <li data-mr-block>१ महिन्याचा पुरवठा</li><li data-en-block>1 month supply</li>
+          <li data-mr-block>मोफत शिपिंग</li><li data-en-block>Free shipping</li>
+        </ul><br>
+        <a href="#order" class="btn btn-primary" style="width:100%;justify-content:center;"><span data-mr>ऑर्डर करा</span><span data-en>Order Now</span></a>
+      </div>
+      <div class="price-card">
+        <h3 data-mr>होलसेल ऑर्डर</h3><h3 data-en>Wholesale Orders</h3>
+        <div class="amt" data-mr>संपर्क करा</div><div class="amt" data-en>On Request</div>
+        <ul>
+          <li data-mr-block>बल्क प्रमाणासाठी सवलत</li><li data-en-block>Bulk quantity discounts</li>
+          <li data-mr-block>डिस्ट्रिब्युटरसाठी विशेष दर</li><li data-en-block>Special distributor rates</li>
+        </ul><br>
+        <a href="https://wa.me/917385319593" target="_blank" class="btn btn-outline" style="width:100%;justify-content:center;">💬 WhatsApp</a>
+      </div>
+    </div>
+    <p class="wholesale-note" data-mr>बल्क व डिस्ट्रिब्युटर किमतीसाठी आम्हाला WhatsApp वर संपर्क करा.</p>
+    <p class="wholesale-note" data-en>Contact us on WhatsApp for bulk and distributor pricing.</p>
+  </div>
+</section>
+
+<!-- ORDER FORM -->
+<section class="section-pad order-section" id="order">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag" data-mr>ऑर्डर फॉर्म</span><span class="tag" data-en>Order Form</span>
+      <h2><span data-mr>तुमची ऑर्डर नोंदवा</span><span data-en>Place Your Order</span></h2>
+      <p data-mr>फॉर्म भरा — आम्ही WhatsApp वर तुमची ऑर्डर पुष्टी करू.</p>
+      <p data-en>Fill the form below — we'll confirm your order on WhatsApp.</p>
+    </div>
+    <div class="order-card">
+      <form id="orderForm" class="form-grid" onsubmit="submitOrder(event)">
+        <div>
+          <label data-mr>पूर्ण नाव</label><label data-en>Full Name</label>
+          <input type="text" id="f-name" required>
+        </div>
+        <div>
+          <label data-mr>मोबाईल नंबर</label><label data-en>Mobile Number</label>
+          <input type="tel" id="f-phone" pattern="[0-9]{10}" required>
+        </div>
+        <div>
+          <label data-mr>शहर / गाव</label><label data-en>City / Village</label>
+          <input type="text" id="f-city" required>
+        </div>
+        <div>
+          <label data-mr>प्रमाण</label><label data-en>Quantity</label>
+          <select id="f-qty">
+            <option data-mr-block value="१ पॅक (१०० ग्रॅम)">१ पॅक (१०० ग्रॅम)</option>
+            <option data-en-block value="1 Pack (100g)">1 Pack (100g)</option>
+            <option data-mr-block value="कॉम्बो पॅक (३x१०० ग्रॅम)">कॉम्बो पॅक (३x१०० ग्रॅम)</option>
+            <option data-en-block value="Combo Pack (3x100g)">Combo Pack (3x100g)</option>
+            <option data-mr-block value="होलसेल चौकशी">होलसेल चौकशी</option>
+            <option data-en-block value="Wholesale Inquiry">Wholesale Inquiry</option>
+          </select>
+        </div>
+        <div class="full">
+          <label data-mr>पत्ता</label><label data-en>Address</label>
+          <textarea id="f-address" rows="2" required></textarea>
+        </div>
+        <div class="full">
+          <label data-mr>टिपणी (वैकल्पिक)</label><label data-en>Notes (optional)</label>
+          <textarea id="f-notes" rows="2"></textarea>
+        </div>
+        <div class="full">
+          <button type="submit" class="btn btn-primary submit-btn">
+            💬 <span data-mr>WhatsApp वर ऑर्डर पाठवा</span><span data-en>Send Order via WhatsApp</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section-pad" style="background:#fff;" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag" data-mr>संपर्क</span><span class="tag" data-en>Contact</span>
+      <h2><span data-mr>आमच्याशी संपर्क साधा</span><span data-en>Get in Touch</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-row"><span class="icon">📞</span><div><strong data-mr>फोन नंबर</strong><strong data-en>Phone Number</strong><div>+917385319593</div></div></div>
+        <div class="contact-row"><span class="icon">💬</span><div><strong>WhatsApp</strong><div>+917385319593</div></div></div>
+        <div class="contact-row"><span class="icon">✉️</span><div><strong>Email</strong><div>info@shrinimoringa.com</div></div></div>
+        <div class="contact-row"><span class="icon">📍</span><div><strong data-mr>व्यवसाय पत्ता</strong><strong data-en>Business Address</strong><div data-mr>५३४/२ रोकडे वस्ती, करमाळा चिखलठाण, सोलापूर, महाराष्ट्र ४१३२०२</div><div data-en>534/2 Rokade Vasti, Karmala Chikhalthan, Solapur, Maharashtra 413202</div></div></div>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram">📷</a><a href="#" aria-label="Facebook">📘</a><a href="#" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div class="map-box" data-mr>Google Maps येथे दिसेल</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <h4>SHRINI</h4>
+      <p style="max-width:260px;color:rgba(255,255,255,0.68);" data-mr>१००% ऑर्गेनिक, लॅब टेस्टेड मोरिंगा पावडर — संपूर्ण कुटुंबासाठी नैसर्गिक आरोग्य.</p>
+      <p style="max-width:260px;color:rgba(255,255,255,0.68);" data-en>100% organic, lab-tested Moringa Powder — natural wellness for the whole family.</p>
+    </div>
+    <div>
+      <h4 data-mr>क्विक लिंक्स</h4><h4 data-en>Quick Links</h4>
+      <a href="#benefits"><span data-mr>फायदे</span><span data-en>Benefits</span></a>
+      <a href="#lab-report"><span data-mr>लॅब रिपोर्ट</span><span data-en>Lab Report</span></a>
+      <a href="#faq">FAQ</a>
+      <a href="#order"><span data-mr>ऑर्डर करा</span><span data-en>Order Now</span></a>
+    </div>
+    <div>
+      <h4 data-mr>संपर्क</h4><h4 data-en>Contact</h4>
+      <a href="tel:+917385319593">+917385319593</a>
+      <a href="mailto:info@shrinimoringa.com">info@shrinimoringa.com</a>
+    </div>
+  </div>
+  <div class="wrap copyright">
+    © 2026 SHRINI Organic Moringa Powder. <span data-mr>सर्व हक्क राखीव.</span><span data-en>All rights reserved.</span>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="float-wa" href="https://wa.me/917385319593" target="_blank" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.85.5 3.58 1.39 5.06L2 22l5.25-1.37a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.94C21.96 6.45 17.5 2 12.04 2zm5.78 14.13c-.24.68-1.4 1.3-1.93 1.38-.49.08-1.11.11-1.79-.11-.41-.13-.94-.31-1.62-.6-2.85-1.23-4.7-4.1-4.84-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.74-2.08 1-2.36.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.81 2 .88 2.15.07.15.12.33.02.53-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.14-.3.29-.13.57.17.28.76 1.25 1.63 2.02 1.13 1 2.08 1.31 2.37 1.46.29.15.46.13.63-.05.17-.18.71-.83.9-1.11.19-.28.38-.23.64-.14.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.7-.17 1.38z"/></svg>
+</a>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-mobile-cta">
+  <a href="https://wa.me/917385319593" target="_blank" class="btn" style="background:#25D366;color:#fff;">💬 WhatsApp</a>
+  <a href="#order" class="btn btn-primary"><span data-mr>ऑर्डर करा</span><span data-en>Order Now</span></a>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+let currentLang = 'mr';
+function setLang(lang){
+  currentLang = lang;
+  document.body.classList.toggle('lang-en', lang === 'en');
+  document.getElementById('btn-mr').classList.toggle('active', lang === 'mr');
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.documentElement.lang = lang;
+}
+
+// Tabs
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('panel-' + btn.dataset.tab).classList.add('active');
+  });
+});
+
+// FAQ data
+const faqs = [
+  {
+    qmr: "मोरिंगा पावडर रोज किती घ्यावी?", amr: "दररोज ½ ते १ चमचा कोमट पाणी, दूध किंवा मधासोबत घेणे योग्य आहे.",
+    qen: "How much Moringa Powder should I take daily?", aen: "½ to 1 teaspoon daily mixed with warm water, milk, or honey is recommended."
+  },
+  {
+    qmr: "गर्भवती महिला मोरिंगा पावडर घेऊ शकतात का?", amr: "गर्भवती महिलांनी वापरण्यापूर्वी डॉक्टरांचा सल्ला घ्यावा.",
+    qen: "Can pregnant women take Moringa Powder?", aen: "Pregnant women should consult their doctor before use."
+  },
+  {
+    qmr: "ही पावडर लॅब टेस्टेड आहे का?", amr: "होय, Jeevanrekha Analytical Services (OPC) Pvt. Ltd. द्वारे ही पावडर तपासली गेली आहे. लॅब रिपोर्ट वरच्या सेक्शनमध्ये उपलब्ध आहे.",
+    qen: "Is this powder lab tested?", aen: "Yes, it has been tested by Jeevanrekha Analytical Services (OPC) Pvt. Ltd. The full lab report is available above."
+  },
+  {
+    qmr: "ऑर्डर कशी करावी?", amr: "खालील ऑर्डर फॉर्म भरा — सबमिट केल्यावर तुमची माहिती WhatsApp वर पाठवली जाईल आणि आम्ही ऑर्डर पुष्टी करू.",
+    qen: "How do I place an order?", aen: "Fill the order form below — on submit your details are sent via WhatsApp and we'll confirm your order."
+  },
+  {
+    qmr: "डिलिव्हरी किती दिवसात होते?", amr: "साधारणपणे ३-५ कामकाजी दिवसांत संपूर्ण महाराष्ट्रात डिलिव्हरी केली जाते.",
+    qen: "How long does delivery take?", aen: "Delivery typically takes 3-5 business days across Maharashtra."
+  }
+];
+const faqList = document.getElementById('faq-list');
+faqs.forEach((f, i) => {
+  const item = document.createElement('div');
+  item.className = 'faq-item';
+  item.innerHTML = `
+    <div class="faq-q">
+      <span><span data-mr>${f.qmr}</span><span data-en>${f.qen}</span></span>
+      <span class="plus">+</span>
+    </div>
+    <div class="faq-a"><p><span data-mr>${f.amr}</span><span data-en>${f.aen}</span></p></div>
+  `;
+  item.querySelector('.faq-q').addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(fi => {fi.classList.remove('open'); fi.querySelector('.faq-a').style.maxHeight = null;});
+    if(!isOpen){
+      item.classList.add('open');
+      const a = item.querySelector('.faq-a');
+      a.style.maxHeight = a.scrollHeight + 30 + 'px';
+    }
+  });
+  faqList.appendChild(item);
+});
+
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2600);
+}
+
+function submitOrder(e){
+  e.preventDefault();
+  const name = document.getElementById('f-name').value;
+  const phone = document.getElementById('f-phone').value;
+  const city = document.getElementById('f-city').value;
+  const qty = document.getElementById('f-qty').value;
+  const address = document.getElementById('f-address').value;
+  const notes = document.getElementById('f-notes').value;
+
+  let message;
+  if(currentLang === 'mr'){
+    message = `नमस्कार,\n\nमला मोरिंगा पावडरची ऑर्डर द्यायची आहे.\n\nनाव: ${name}\nमोबाईल: ${phone}\nशहर: ${city}\nप्रमाण: ${qty}\nपत्ता: ${address}${notes ? '\nटिपणी: ' + notes : ''}\n\nकृपया ऑर्डरची पुष्टी करा.`;
+  } else {
+    message = `Hello,\n\nI would like to order Moringa Powder.\n\nName: ${name}\nPhone: ${phone}\nCity: ${city}\nQuantity: ${qty}\nAddress: ${address}${notes ? '\nNotes: ' + notes : ''}\n\nPlease confirm my order.`;
+  }
+  const waUrl = `https://wa.me/917385319593?text=${encodeURIComponent(message)}`;
+  showToast(currentLang === 'mr' ? 'WhatsApp वर पाठवत आहे...' : 'Redirecting to WhatsApp...');
+  setTimeout(() => window.open(waUrl, '_blank'), 700);
+}
+</script>
+</body>
+</html>
